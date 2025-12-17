@@ -1,0 +1,28 @@
+name: food_recipes_app
+description: A Flutter app for food recipes.
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.10.3
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # أضف هذه الحزم
+  provider: ^6.0.5  # لإدارة الحالة (State Management)
+  http: ^1.1.0      # للتكامل المستقبلي مع API، لكن غير مستخدم هنا
+  shimmer: ^3.0.0   # لتأثير التحميل
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/recipes.json
+    - assets/images/

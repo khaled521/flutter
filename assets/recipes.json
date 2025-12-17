@@ -1,0 +1,167 @@
+[
+  {
+    "id": "1",
+    "name": "Spaghetti Carbonara",
+    "description": "Classic Italian pasta with eggs, cheese, and pancetta.",
+    "image":"assets/images/Spaghetti_Carbonara.jpg?w=400",
+    "ingredients": ["200g spaghetti", "100g pancetta", "2 eggs", "50g Parmesan", "Black pepper"],
+    "steps": ["Boil pasta.", "Cook pancetta.", "Mix eggs and cheese.", "Combine all."],
+    "category": "Dinner",
+    "rating": 4.5,
+    "cookingTime": "20 min"
+  },
+  {
+    "id": "2",
+    "name": "Avocado Toast",
+    "description": "Simple and healthy breakfast toast.",
+    "image": "https://images.unsplash.com/photo-1541519227354-08fa5d50c44d?w=400",
+    "ingredients": ["Bread", "Avocado", "Salt", "Lemon"],
+    "steps": ["Toast bread.", "Mash avocado.", "Spread on toast.", "Season."],
+    "category": "Breakfast",
+    "rating": 4.0,
+    "cookingTime": "10 min"
+  },
+  {
+    "id": "3",
+    "name": "Chicken Stir Fry",
+    "description": "Quick and flavorful stir-fried chicken.",
+    "image": "https://images.unsplash.com/photo-1603133872878-684f208fb84b?w=400",
+    "ingredients": ["Chicken breast", "Vegetables", "Soy sauce", "Garlic"],
+    "steps": ["Cut chicken.", "Stir-fry veggies.", "Add chicken.", "Season."],
+    "category": "Lunch",
+    "rating": 4.2,
+    "cookingTime": "15 min"
+  },
+  {
+    "id": "4",
+    "name": "Green Smoothie",
+    "description": "Refreshing healthy drink.",
+    "image": "assets/images/Green_Smoothid.jpeg?w=400",
+    "ingredients": ["Spinach", "Banana", "Almond milk", "Honey"],
+    "steps": ["Blend all ingredients.", "Serve cold."],
+    "category": "Drinks",
+    "rating": 4.3,
+    "cookingTime": "5 min"
+  },
+  {
+    "id": "5",
+    "name": "Salad Bowl",
+    "description": "Fresh and nutritious salad.",
+    "image": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=400",
+    "ingredients": ["Lettuce", "Tomatoes", "Cucumber", "Olive oil"],
+    "steps": ["Chop veggies.", "Mix in bowl.", "Dress with oil."],
+    "category": "Healthy",
+    "rating": 4.1,
+    "cookingTime": "10 min"
+  },
+  {
+    "id": "6",
+    "name": "Pancakes",
+    "description": "Fluffy breakfast pancakes.",
+    "image": "https://images.unsplash.com/photo-1528207776546-365bb710ee93?w=400",
+    "ingredients": ["Flour", "Milk", "Eggs", "Butter"],
+    "steps": ["Mix batter.", "Cook on griddle.", "Serve with syrup."],
+    "category": "Breakfast",
+    "rating": 4.4,
+    "cookingTime": "15 min"
+  },
+  {
+    "id": "7",
+    "name": "Beef Stew",
+    "description": "Hearty slow-cooked stew.",
+    "image": "assets/images/Beef_Stew.jpeg?w=400",
+    "ingredients": ["Beef", "Potatoes", "Carrots", "Onions"],
+    "steps": ["Brown beef.", "Add veggies.", "Simmer."],
+    "category": "Dinner",
+    "rating": 4.6,
+    "cookingTime": "2 hours"
+  },
+  {
+    "id": "8",
+    "name": "Fruit Salad",
+    "description": "Sweet and fresh fruit mix.",
+    "image": "https://images.unsplash.com/photo-1490474418585-ba9bad8fd0ea?w=400",
+    "ingredients": ["Apples", "Oranges", "Berries", "Honey"],
+    "steps": ["Chop fruits.", "Mix.", "Drizzle honey."],
+    "category": "Healthy",
+    "rating": 4.0,
+    "cookingTime": "10 min"
+  },
+  {
+    "id": "9",
+    "name": "Pizza Margherita",
+    "description": "Classic cheese pizza.",
+    "image": "https://images.unsplash.com/photo-1513104890138-7c749659a591?w=400",
+    "ingredients": ["Dough", "Tomato sauce", "Mozzarella", "Basil"],
+    "steps": ["Roll dough.", "Add sauce and cheese.", "Bake."],
+    "category": "Lunch",
+    "rating": 4.7,
+    "cookingTime": "25 min"
+  },
+  {
+    "id": "10",
+    "name": "Oatmeal",
+    "description": "Warm and comforting breakfast.",
+    "image": "assets/images/Oatmeal.jpg?w=400",
+    "ingredients": ["Oats", "Milk", "Banana", "Cinnamon"],
+    "steps": ["Cook oats in milk.", "Add toppings."],
+    "category": "Breakfast",
+    "rating": 4.2,
+    "cookingTime": "10 min"
+  },
+  {
+    "id": "11",
+    "name": "Grilled Salmon",
+    "description": "Healthy grilled fish.",
+    "image": "https://images.unsplash.com/photo-1467003909585-2f8a72700288?w=400",
+    "ingredients": ["Salmon", "Lemon", "Herbs", "Olive oil"],
+    "steps": ["Season salmon.", "Grill.", "Serve."],
+    "category": "Dinner",
+    "rating": 4.5,
+    "cookingTime": "20 min"
+  },
+  {
+    "id": "12",
+    "name": "Smoothie Bowl",
+    "description": "Thick and topped smoothie.",
+    "image": "assets/images/Smoothie_Bowl.jpg?w=400",
+    "ingredients": ["Frozen berries", "Yogurt", "Granola", "Nuts"],
+    "steps": ["Blend base.", "Top with granola."],
+    "category": "Drinks",
+    "rating": 4.3,
+    "cookingTime": "5 min"
+  },
+  {
+    "id": "13",
+    "name": "Veggie Wrap",
+    "description": "Healthy wrap with veggies.",
+    "image": "https://images.unsplash.com/photo-1540420773420-3366772f4999?w=400",
+    "ingredients": ["Tortilla", "Veggies", "Hummus", "Cheese"],
+    "steps": ["Spread hummus.", "Add veggies.", "Roll."],
+    "category": "Lunch",
+    "rating": 4.1,
+    "cookingTime": "10 min"
+  },
+  {
+    "id": "14",
+    "name": "Chocolate Cake",
+    "description": "Rich dessert cake.",
+    "image": "https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=400",
+    "ingredients": ["Flour", "Cocoa", "Sugar", "Eggs"],
+    "steps": ["Mix batter.", "Bake.", "Frost."],
+    "category": "Dinner",
+    "rating": 4.8,
+    "cookingTime": "45 min"
+  },
+  {
+    "id": "15",
+    "name": "Herbal Tea",
+    "description": "Calming herbal drink.",
+    "image": "https://images.unsplash.com/photo-1544787219-7f47ccb76574?w=400",
+    "ingredients": ["Tea leaves", "Hot water", "Lemon", "Honey"],
+    "steps": ["Steep tea.", "Add lemon and honey."],
+    "category": "Drinks",
+    "rating": 4.0,
+    "cookingTime": "5 min"
+  }
+]
